@@ -1,0 +1,73 @@
+[Title]
+Synthetic PHITS 10 cm Light-Water Slab Benchmark (De-Identified Example)
+$ Clean synthetic example for `python scripts/mc_audit.py input --engine phits <this-file>`
+$ Note: Always run PHITS >= 3.371 (3.36/3.37 had the JAEA GEM evaporation isotropy bug).
+
+[Parameters]
+icntl    = 0       $ 0: transport; set 8 for [T-Gshow] 2D geometry slice verification first
+maxcas   = 10000
+maxbch   = 10
+e-mode   = 2
+dmax(2)  = 20.0
+
+[Source]
+s-type   = 1       $ Cylindrical monoenergetic neutron beam
+proj     = neutron
+e0       = 1.0     $ 1.0 MeV
+r0       = 1.0     $ 1.0 cm beam radius
+z0       = -5.0
+z1       = -5.0
+dir      = 1.0     $ +z monodirectional
+
+[Material]
+mat[1]   1H 2.0  16O 1.0  $ H2O atomic ratio 2:1
+
+[Surface]
+1  pz  0.0         $ Front face of water slab (cm)
+2  pz  10.0        $ Rear face of water slab (cm)
+3  cz  20.0        $ Lateral cylinder radius (cm)
+4  so  50.0        $ Outer spherical boundary (cm)
+
+[Cell]
+100  1  -1.0  1 -2 -3            $ Light-water slab (mass density 1.0 g/cm^3)
+101  0       -4 (-1 : 2 : 3)     $ Surrounding vacuum region
+102 -1        4                  $ Exterior graveyard (outer void)
+
+[T-Gshow]
+title    = 2D xz geometry slice verification
+mesh     = xyz
+x-type   = 2
+nx       = 100
+xmin     = -25.0
+xmax     = 25.0
+y-type   = 1
+ny       = 1
+-0.5  0.5
+z-type   = 2
+nz       = 100
+zmin     = -10.0
+zmax     = 20.0
+axis     = xz
+file     = geometry_xz.out
+epsout   = 1
+
+[T-Track]
+title    = Cell-averaged neutron track-length flux in water slab
+mesh     = reg
+reg      = 100
+unit     = 1       $ 1/cm^2/source
+axis     = reg
+file     = track_flux.out
+
+[T-Cross]
+title    = Transmitted neutron current across slab rear surface
+mesh     = reg
+reg      = 1
+r-from   r-to   area
+100      101    1256.637
+output   = current
+unit     = 1       $ 1/cm^2/source
+axis     = eng
+file     = cross_current.out
+
+[End]

@@ -1,0 +1,39 @@
+name: Monte Carlo Transport CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.11", "3.13"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Validate SKILL.md, synthetic decks, preflight, manifest, and leak hygiene
+        run: |
+          python scripts/mc_audit.py self-check
+          python scripts/mc_audit.py input --engine mcnp examples/synthetic_mcnp_sphere.inp
+          python scripts/mc_audit.py input --engine phits examples/synthetic_phits_slab.inp
+          python scripts/mc_audit.py preflight assets/preflight-spec.example.json
+          python scripts/mc_audit.py manifest assets/run-manifest.example.json
+      - name: Run synthetic positive and adversarial negative unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Run zero-dependency 1D Beer-Lambert benchmark and render SVG figure
+        run: |
+          python examples/beer_lambert_benchmark.py
+          python examples/render_verification_figure.py
+      - name: Verify OpenMC readiness gate fails cleanly when OpenMC is absent
+        shell: bash
+        run: |
+          set +e
+          python scripts/mc_audit.py openmc-env
+          code=$?
+          if [ "$code" -ne 0 ] && [ "$code" -ne 1 ]; then exit 1; fi

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 430" width="980" height="430" role="img" aria-label="Monte Carlo Transport Verification Preview">
+<defs><style>
+  .bg { fill: #ffffff; }
+  .card { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1; }
+  .title { font: 700 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+  .sub { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+  .ptitle { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+  .axis { stroke: #334155; stroke-width: 1.2; fill: none; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; }
+  .tick { font: 400 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #475569; }
+  .label { font: 600 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #334155; }
+  .badge { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #065f46; }
+</style></defs>
+<rect class="bg" x="0" y="0" width="980" height="430" rx="10"/>
+<rect x="1" y="1" width="978" height="428" rx="10" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text class="title" x="28" y="31">Monte Carlo Transport — Verified Analytic &amp; Cross-Machine Benchmark</text>
+<text class="sub" x="28" y="49">1D pure absorber (&#x3A3;&#x209C; = 0.25 cm&#x207B;&#xB9;, N = 80,000 histories/stream) · Rendered directly from benchmark output (not a conceptual sketch)</text>
+<rect x="812" y="16" width="140" height="26" rx="13" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+<text class="badge" x="882" y="33" text-anchor="middle">GATE: PASS (|z|&#x2264;3)</text>
+<rect class="card" x="74" y="72" width="400" height="290"/>
+<text class="ptitle" x="74" y="62">A. Depth Attenuation Profile (Analytic vs. Two MC Streams, 1&#x3C3; bars)</text>
+<line class="grid" x1="74" y1="343.2" x2="474" y2="343.2"/>
+<text class="tick" x="66" y="346.7" text-anchor="end">0.05</text>
+<line class="grid" x1="74" y1="284.8" x2="474" y2="284.8"/>
+<text class="tick" x="66" y="288.3" text-anchor="end">0.1</text>
+<line class="grid" x1="74" y1="226.4" x2="474" y2="226.4"/>
+<text class="tick" x="66" y="229.9" text-anchor="end">0.2</text>
+<line class="grid" x1="74" y1="149.2" x2="474" y2="149.2"/>
+<text class="tick" x="66" y="152.7" text-anchor="end">0.5</text>
+<line class="grid" x1="74" y1="90.8" x2="474" y2="90.8"/>
+<text class="tick" x="66" y="94.3" text-anchor="end">1</text>
+<line class="grid" x1="74.0" y1="72" x2="74.0" y2="362"/>
+<text class="tick" x="74.0" y="378" text-anchor="middle">0</text>
+<line class="grid" x1="146.7" y1="72" x2="146.7" y2="362"/>
+<text class="tick" x="146.7" y="378" text-anchor="middle">2</text>
+<line class="grid" x1="219.5" y1="72" x2="219.5" y2="362"/>
+<text class="tick" x="219.5" y="378" text-anchor="middle">4</text>
+<line class="grid" x1="292.2" y1="72" x2="292.2" y2="362"/>
+<text class="tick" x="292.2" y="378" text-anchor="middle">6</text>
+<line class="grid" x1="364.9" y1="72" x2="364.9" y2="362"/>
+<text class="tick" x="364.9" y="378" text-anchor="middle">8</text>
+<line class="grid" x1="437.6" y1="72" x2="437.6" y2="362"/>
+<text class="tick" x="437.6" y="378" text-anchor="middle">10</text>
+<polyline class="axis" points="74,72 74,362 474,362"/>
+<text class="label" x="274.0" y="398" text-anchor="middle">Slab Depth x (cm)</text>
+<text class="label" x="28" y="217.0" text-anchor="middle" transform="rotate(-90 28 217.0)">Transmitted Fraction T(x) [log]</text>
+<polyline fill="none" stroke="#0f172a" stroke-width="2" points="74.0,90.8 77.6,92.9 81.3,95.0 84.9,97.1 88.5,99.2 92.2,101.3 95.8,103.4 99.5,105.5 103.1,107.7 106.7,109.8 110.4,111.9 114.0,114.0 117.6,116.1 121.3,118.2 124.9,120.3 128.5,122.4 132.2,124.5 135.8,126.6 139.5,128.7 143.1,130.8 146.7,132.9 150.4,135.0 154.0,137.1 157.6,139.2 161.3,141.4 164.9,143.5 168.5,145.6 172.2,147.7 175.8,149.8 179.5,151.9 183.1,154.0 186.7,156.1 190.4,158.2 194.0,160.3 197.6,162.4 201.3,164.5 204.9,166.6 208.5,168.7 212.2,170.8 215.8,172.9 219.5,175.1 223.1,177.2 226.7,179.3 230.4,181.4 234.0,183.5 237.6,185.6 241.3,187.7 244.9,189.8 248.5,191.9 252.2,194.0 255.8,196.1 259.5,198.2 263.1,200.3 266.7,202.4 270.4,204.5 274.0,206.6 277.6,208.8 281.3,210.9 284.9,213.0 288.5,215.1 292.2,217.2 295.8,219.3 299.5,221.4 303.1,223.5 306.7,225.6 310.4,227.7 314.0,229.8 317.6,231.9 321.3,234.0 324.9,236.1 328.5,238.2 332.2,240.3 335.8,242.5 339.5,244.6 343.1,246.7 346.7,248.8 350.4,250.9 354.0,253.0 357.6,255.1 361.3,257.2 364.9,259.3 368.5,261.4 372.2,263.5 375.8,265.6 379.5,267.7 383.1,269.8 386.7,271.9 390.4,274.1 394.0,276.2 397.6,278.3 401.3,280.4 404.9,282.5 408.5,284.6 412.2,286.7 415.8,288.8 419.5,290.9 423.1,293.0 426.7,295.1 430.4,297.2 434.0,299.3 437.6,301.4 441.3,303.5 444.9,305.6 448.5,307.8 452.2,309.9 455.8,312.0"/>
+<line x1="106.0" y1="111.7" x2="106.0" y2="112.1" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="106.0" cy="111.9" r="3.6" fill="#2563eb" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="114.7" y1="112.1" x2="114.7" y2="112.4" stroke="#0d9488" stroke-width="1.6"/>
+<rect x="111.5" y="109.0" width="6.4" height="6.4" transform="rotate(45 114.7 112.2)" fill="#0d9488" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="142.4" y1="133.1" x2="142.4" y2="133.6" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="142.4" cy="133.3" r="3.6" fill="#2563eb" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="151.1" y1="132.9" x2="151.1" y2="133.4" stroke="#0d9488" stroke-width="1.6"/>
+<rect x="147.9" y="129.9" width="6.4" height="6.4" transform="rotate(45 151.1 133.1)" fill="#0d9488" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="215.1" y1="175.0" x2="215.1" y2="175.8" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="215.1" cy="175.4" r="3.6" fill="#2563eb" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="223.8" y1="174.8" x2="223.8" y2="175.6" stroke="#0d9488" stroke-width="1.6"/>
+<rect x="220.6" y="172.0" width="6.4" height="6.4" transform="rotate(45 223.8 175.2)" fill="#0d9488" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="287.8" y1="217.4" x2="287.8" y2="218.5" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="287.8" cy="218.0" r="3.6" fill="#2563eb" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="296.5" y1="216.1" x2="296.5" y2="217.2" stroke="#0d9488" stroke-width="1.6"/>
+<rect x="293.3" y="213.5" width="6.4" height="6.4" transform="rotate(45 296.5 216.7)" fill="#0d9488" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="360.5" y1="259.2" x2="360.5" y2="260.7" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="360.5" cy="260.0" r="3.6" fill="#2563eb" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="369.3" y1="258.9" x2="369.3" y2="260.4" stroke="#0d9488" stroke-width="1.6"/>
+<rect x="366.1" y="256.5" width="6.4" height="6.4" transform="rotate(45 369.3 259.7)" fill="#0d9488" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="433.3" y1="301.5" x2="433.3" y2="303.5" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="433.3" cy="302.5" r="3.6" fill="#2563eb" stroke="#ffffff" stroke-width="0.9"/>
+<line x1="442.0" y1="300.4" x2="442.0" y2="302.4" stroke="#0d9488" stroke-width="1.6"/>
+<rect x="438.8" y="298.2" width="6.4" height="6.4" transform="rotate(45 442.0 301.4)" fill="#0d9488" stroke="#ffffff" stroke-width="0.9"/>
+<rect x="269" y="86" width="194" height="62" rx="6" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1"/>
+<line x1="279" y1="102" x2="299" y2="102" stroke="#0f172a" stroke-width="2"/>
+<text class="tick" x="307" y="106">Analytic exp(-0.25x)</text>
+<circle cx="289" cy="120" r="3.5" fill="#2563eb"/>
+<text class="tick" x="307" y="124">Stream A (seed 20261217)</text>
+<rect x="285.8" y="134.8" width="6.4" height="6.4" transform="rotate(45 289 138)" fill="#0d9488"/>
+<text class="tick" x="307" y="142">Stream B (seed 98765432)</text>
+<rect class="card" x="556" y="72" width="390" height="290"/>
+<text class="ptitle" x="556" y="62">B. Cross-Machine Consistency Residuals (z-score, max |z| = 1.65)</text>
+<rect x="556" y="102.5" width="390" height="228.9" fill="#fef3c7" fill-opacity="0.45"/>
+<rect x="556" y="140.7" width="390" height="152.6" fill="#dcfce7" fill-opacity="0.55"/>
+<line x1="556" y1="217.0" x2="946" y2="217.0" stroke="#64748b" stroke-width="1.2"/>
+<line x1="556" y1="102.5" x2="946" y2="102.5" stroke="#d97706" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="556" y1="331.5" x2="946" y2="331.5" stroke="#d97706" stroke-width="1" stroke-dasharray="4,3"/>
+<text class="tick" x="548" y="335.0" text-anchor="end">-3</text>
+<text class="tick" x="548" y="296.8" text-anchor="end">-2</text>
+<text class="tick" x="548" y="258.7" text-anchor="end">-1</text>
+<text class="tick" x="548" y="220.5" text-anchor="end">+0</text>
+<text class="tick" x="548" y="182.3" text-anchor="end">+1</text>
+<text class="tick" x="548" y="144.2" text-anchor="end">+2</text>
+<text class="tick" x="548" y="106.0" text-anchor="end">+3</text>
+<line class="grid" x1="556.0" y1="72" x2="556.0" y2="362"/>
+<text class="tick" x="556.0" y="378" text-anchor="middle">0</text>
+<line class="grid" x1="626.9" y1="72" x2="626.9" y2="362"/>
+<text class="tick" x="626.9" y="378" text-anchor="middle">2</text>
+<line class="grid" x1="697.8" y1="72" x2="697.8" y2="362"/>
+<text class="tick" x="697.8" y="378" text-anchor="middle">4</text>
+<line class="grid" x1="768.7" y1="72" x2="768.7" y2="362"/>
+<text class="tick" x="768.7" y="378" text-anchor="middle">6</text>
+<line class="grid" x1="839.6" y1="72" x2="839.6" y2="362"/>
+<text class="tick" x="839.6" y="378" text-anchor="middle">8</text>
+<line class="grid" x1="910.5" y1="72" x2="910.5" y2="362"/>
+<text class="tick" x="910.5" y="378" text-anchor="middle">10</text>
+<polyline class="axis" points="556,72 556,362 946,362"/>
+<text class="label" x="751.0" y="398" text-anchor="middle">Slab Depth x (cm)</text>
+<text class="label" x="520" y="217.0" text-anchor="middle" transform="rotate(-90 520 217.0)">z = (A - B) / &#x221A;(&#x3C3;&#x2090;&#xB2; + &#x3C3;&#x2091;&#xB2;)</text>
+<line x1="591.5" y1="217.0" x2="591.5" y2="164.1" stroke="#4f46e5" stroke-width="2"/>
+<circle cx="591.5" cy="164.1" r="4.2" fill="#4f46e5" stroke="#ffffff" stroke-width="1"/>
+<text class="tick" x="591.5" y="156.1" text-anchor="middle">+1.39</text>
+<line x1="626.9" y1="217.0" x2="626.9" y2="239.4" stroke="#4f46e5" stroke-width="2"/>
+<circle cx="626.9" cy="239.4" r="4.2" fill="#4f46e5" stroke="#ffffff" stroke-width="1"/>
+<text class="tick" x="626.9" y="253.4" text-anchor="middle">-0.59</text>
+<line x1="697.8" y1="217.0" x2="697.8" y2="230.9" stroke="#4f46e5" stroke-width="2"/>
+<circle cx="697.8" cy="230.9" r="4.2" fill="#4f46e5" stroke="#ffffff" stroke-width="1"/>
+<text class="tick" x="697.8" y="244.9" text-anchor="middle">-0.36</text>
+<line x1="768.7" y1="217.0" x2="768.7" y2="280.0" stroke="#4f46e5" stroke-width="2"/>
+<circle cx="768.7" cy="280.0" r="4.2" fill="#4f46e5" stroke="#ffffff" stroke-width="1"/>
+<text class="tick" x="768.7" y="294.0" text-anchor="middle">-1.65</text>
+<line x1="839.6" y1="217.0" x2="839.6" y2="226.8" stroke="#4f46e5" stroke-width="2"/>
+<circle cx="839.6" cy="226.8" r="4.2" fill="#4f46e5" stroke="#ffffff" stroke-width="1"/>
+<text class="tick" x="839.6" y="240.8" text-anchor="middle">-0.26</text>
+<line x1="910.5" y1="217.0" x2="910.5" y2="245.9" stroke="#4f46e5" stroke-width="2"/>
+<circle cx="910.5" cy="245.9" r="4.2" fill="#4f46e5" stroke="#ffffff" stroke-width="1"/>
+<text class="tick" x="910.5" y="259.9" text-anchor="middle">-0.76</text>
+<text class="sub" x="28" y="418">Generated by examples/render_verification_figure.py · Audited via scripts/mc_audit.py (manifest + compare gates PASS)</text>
+</svg>

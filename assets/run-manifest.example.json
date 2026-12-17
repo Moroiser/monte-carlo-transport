@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "run_id": "synthetic-beer-lambert-water-slab-001",
+  "engine": {
+    "name": "phits",
+    "version": "3.371",
+    "physics_models": ["e-mode=2", "JENDL-5-neutron"]
+  },
+  "inputs": [
+    {
+      "logical_name": "water_slab_synthetic.inp",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "nuclear_data": {
+    "library": "JENDL-5",
+    "version": "2023-public",
+    "temperature_k": 293.6,
+    "fingerprint": "synthetic-placeholder-digest"
+  },
+  "execution": {
+    "histories": 1000000,
+    "rng_seed": 424242,
+    "parallel_mode": "openmp-8",
+    "exit_code": 0
+  },
+  "statistics": {
+    "target_rel_error": 0.05,
+    "max_observed_rel_error": 0.018,
+    "convergence_status": "PASS"
+  },
+  "visualization": {
+    "geometry_2d_checked": true,
+    "geometry_3d_checked": true,
+    "tally_plot_checked": true
+  },
+  "verification": {
+    "overall_status": "PASS",
+    "benchmark_reference": "Analytic Beer-Lambert monoenergetic attenuation in pure absorber (synthetic unit benchmark)",
+    "notes": "Synthetic example manifest demonstrating sanitized metadata and verified physical evidence gates."
+  }
+}

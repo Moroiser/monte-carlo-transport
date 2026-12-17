@@ -1,0 +1,27 @@
+Synthetic MCNP Monoenergetic Neutron Water-Sphere Benchmark (De-Identified Example)
+c ==============================================================================
+c Purpose: Clean synthetic demonstration deck for monte-carlo-transport static
+c          audit (`python scripts/mc_audit.py input --engine mcnp <this-file>`).
+c Geometry: 10 cm radius light-water sphere surrounded by 5 cm vacuum shell and
+c           exterior zero-importance graveyard.
+c Note: Synthetic teaching example only; verify cross-section suffixes (.80c)
+c       and S(alpha,beta) thermal scattering (mt1 lwtr) against local xsdir.
+c ==============================================================================
+c --- Block 1: Cells ---
+1 1 -1.0  -1       imp:n=1  $ Light-water sphere (mass density 1.0 g/cm^3)
+2 0        1 -2    imp:n=1  $ Vacuum scoring shell
+3 0        2       imp:n=0  $ Exterior graveyard (zero importance)
+
+c --- Block 2: Surfaces ---
+1 so 10.0  $ Outer radius of water sphere (cm)
+2 so 15.0  $ Outer boundary of vacuum shell (cm)
+
+c --- Block 3: Data ---
+mode n
+sdef pos=0 0 0 erg=1.0  $ Isotropic 1.0 MeV point neutron source at origin
+m1   1001.80c 2.0  8016.80c 1.0  $ H2O atomic ratio 2:1
+mt1  lwtr.20t
+f1:n 1     $ Surface crossing current across sphere surface 1 (particles/source)
+f2:n 1     $ Surface-averaged neutron flux on surface 1 (cm^-2/source)
+f4:n 1     $ Cell-averaged track-length neutron flux in water cell 1 (cm^-2/source)
+nps  100000

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "user_confirmed": true,
+  "baseline_sources": [
+    {
+      "role": "material_and_geometry_baseline",
+      "logical_path": "examples/water_slab_synthetic.inp",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "operating_conditions": {
+    "particle": "neutron",
+    "energy_spec": "monoenergetic 1.0 MeV",
+    "normalization_basis": "per source particle (raw) and scaled to 1e12 n/s",
+    "irradiation_cooling_schedule": "steady-state prompt transport (no activation cooling)"
+  },
+  "mesh_and_binning": {
+    "spatial_mesh": "1D depth bins at 1, 2, 4, 6, 8, 10 cm (dx = 1-2 cm)",
+    "energy_bins": "single group integrated",
+    "time_bins": "time-integrated",
+    "target_rel_error": 0.05
+  },
+  "compute_plan": {
+    "engine": "phits",
+    "engine_version": "3.371",
+    "nuclear_data": "JENDL-5",
+    "pilot_histories": 20000,
+    "production_histories": 1000000
+  }
+}
