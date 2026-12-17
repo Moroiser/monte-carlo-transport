@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Monte Carlo Transport — AI evolves. Physics remains.">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09111F"/>
+      <stop offset="52%" stop-color="#0F1C34"/>
+      <stop offset="100%" stop-color="#0B2239"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="78%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="22%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="slabGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.08"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="2" y="2" width="1276" height="356" rx="20" fill="url(#bg)" stroke="#1E3A5F" stroke-width="2"/>
+  <rect x="2" y="2" width="1276" height="356" rx="20" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1276" height="356" rx="20" fill="url(#glowCyan)"/>
+  <rect x="2" y="2" width="1276" height="356" rx="20" fill="url(#glowEmerald)"/>
+
+  <!-- Top subtle accent bar -->
+  <rect x="56" y="40" width="96" height="4" rx="2" fill="url(#accentBar)"/>
+
+  <!-- Eyebrow pill -->
+  <rect x="56" y="58" width="346" height="28" rx="14" fill="#132542" stroke="#254A75" stroke-width="1"/>
+  <circle cx="74" cy="72" r="4" fill="#34D399"/>
+  <text x="88" y="76" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.1" fill="#BAE6FD">MOROIS OPEN SCIENCE · AGENTSKILLS.IO</text>
+
+  <!-- Main Title -->
+  <text x="56" y="148" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">Monte Carlo Transport</text>
+
+  <!-- Tagline -->
+  <text x="56" y="190" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#7DD3FC">AI evolves. Physics remains.</text>
+
+  <!-- Concise Description -->
+  <text x="56" y="228" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" fill="#CBD5E1">Vendor-neutral Agent Skill, vertical ecosystem wayfinder &amp; physical verification</text>
+  <text x="56" y="251" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" fill="#CBD5E1">hub for MCNP, PHITS, OpenMC, Geant4, OpenGATE, OpenTOPAS, FLUKA &amp; Serpent.</text>
+
+  <!-- Metric Pills Row -->
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="56" y="282" width="144" height="36" rx="10" fill="#102038" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="72" y="305" font-size="13.5" font-weight="700" fill="#38BDF8">13</text>
+    <text x="96" y="305" font-size="13" font-weight="500" fill="#E2E8F0">Engines</text>
+
+    <rect x="212" y="282" width="188" height="36" rx="10" fill="#102038" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="228" y="305" font-size="13.5" font-weight="700" fill="#34D399">33</text>
+    <text x="252" y="305" font-size="13" font-weight="500" fill="#E2E8F0">Verified Tools</text>
+
+    <rect x="412" y="282" width="178" height="36" rx="10" fill="#102038" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="428" y="305" font-size="13.5" font-weight="700" fill="#F59E0B">6-Stage</text>
+    <text x="488" y="305" font-size="13" font-weight="500" fill="#E2E8F0">Workflow</text>
+
+    <rect x="602" y="282" width="168" height="36" rx="10" fill="#102038" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="618" y="305" font-size="13.5" font-weight="700" fill="#A78BFA">0-Dep</text>
+    <text x="668" y="305" font-size="13" font-weight="500" fill="#E2E8F0">Fast Audit</text>
+  </g>
+
+  <!-- Right-side stylized Particle Transport & Detector Graphic -->
+  <g transform="translate(808, 42)">
+    <!-- Outer frame -->
+    <rect x="0" y="0" width="416" height="276" rx="16" fill="#0A1526" fill-opacity="0.88" stroke="#1E3A5F" stroke-width="1.2"/>
+
+    <!-- Subtle coordinate axes -->
+    <line x1="28" y1="238" x2="388" y2="238" stroke="#334155" stroke-width="1"/>
+    <line x1="28" y1="238" x2="28" y2="34" stroke="#334155" stroke-width="1"/>
+
+    <!-- Shielding Slab (CSG Cell) -->
+    <rect x="148" y="54" width="96" height="168" rx="6" fill="url(#slabGrad)" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <text x="196" y="45" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#7DD3FC">SHIELD SLAB (CSG)</text>
+
+    <!-- Tally Detector Sphere -->
+    <circle cx="338" cy="138" r="44" fill="#10B981" fill-opacity="0.08" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.5"/>
+    <circle cx="338" cy="138" r="24" fill="#10B981" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="338" y="200" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6EE7B7">TALLY F4 / z-SCORE</text>
+
+    <!-- Source Node -->
+    <circle cx="56" cy="138" r="10" fill="#F59E0B" fill-opacity="0.28"/>
+    <circle cx="56" cy="138" r="5" fill="#FBBF24"/>
+    <text x="56" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#FCD34D">SRC</text>
+
+    <!-- Primary & Scattered Particle Tracks -->
+    <!-- Transmitted neutron track -->
+    <polyline points="56,138 170,138 206,120 244,132 338,138" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Secondary photon / scatter branch -->
+    <polyline points="170,138 198,176 244,162 318,150" fill="none" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.9"/>
+    <!-- Reflected / backscattered track -->
+    <polyline points="56,138 164,114 190,88 122,74" fill="none" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85"/>
+    <!-- Absorbed track -->
+    <polyline points="56,138 158,158 214,196" fill="none" stroke="#A78BFA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8"/>
+
+    <!-- Collision vertices -->
+    <circle cx="170" cy="138" r="3.5" fill="#38BDF8"/>
+    <circle cx="206" cy="120" r="3" fill="#38BDF8"/>
+    <circle cx="198" cy="176" r="3" fill="#34D399"/>
+    <circle cx="164" cy="114" r="3" fill="#F59E0B"/>
+    <circle cx="214" cy="196" r="3.5" fill="#A78BFA"/>
+    <circle cx="338" cy="138" r="4" fill="#34D399"/>
+
+    <!-- Bottom mini status readout -->
+    <rect x="28" y="246" width="360" height="20" rx="5" fill="#0F1F36"/>
+    <text x="40" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">AUDIT: <tspan fill="#34D399" font-weight="700">PASS</tspan>  |  |z| = <tspan fill="#38BDF8" font-weight="700">0.47 &lt; 2.0</tspan>  |  23/23 TESTS</text>
+  </g>
+</svg>

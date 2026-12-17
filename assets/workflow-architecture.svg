@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 430" width="1280" height="430" role="img" aria-label="Monte Carlo Transport Model-Adaptive Routing and Timeless 6-Stage Verification Architecture">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#111D35"/>
+    </linearGradient>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="2" y="2" width="1276" height="426" rx="18" fill="url(#archBg)" stroke="#1E3A5F" stroke-width="2"/>
+
+  <!-- Section 1 Header -->
+  <text x="40" y="38" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#7DD3FC">STAGE 0 · MODEL-ADAPTIVE ENTRY ROUTING</text>
+  <text x="1240" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94A3B8">Built for both edge LLMs &amp; frontier reasoning models</text>
+
+  <!-- Left Routing Card: Compact / Local Models -->
+  <rect x="40" y="54" width="584" height="114" rx="12" fill="#0F1F38" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1.3"/>
+  <rect x="56" y="68" width="150" height="22" rx="11" fill="#1D4ED8" fill-opacity="0.28" stroke="#60A5FA" stroke-opacity="0.45"/>
+  <text x="131" y="83" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#93C5FD">COMPACT / LOCAL LLMs</text>
+  <text x="56" y="114" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Offline Wayfinder + Deterministic Fast-Path</text>
+  <text x="56" y="137" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">• Query 33 curated tools across 13 engines without web search</text>
+  <text x="56" y="156" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">• Offload syntax/cell/surface/tally checks to zero-dep mc_audit.py</text>
+
+  <!-- Right Routing Card: Frontier Models -->
+  <rect x="656" y="54" width="584" height="114" rx="12" fill="#0F242D" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.3"/>
+  <rect x="672" y="68" width="184" height="22" rx="11" fill="#047857" fill-opacity="0.28" stroke="#34D399" stroke-opacity="0.45"/>
+  <text x="764" y="83" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#6EE7B7">FRONTIER REASONING LLMs</text>
+  <text x="672" y="114" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Unconstrained Modeling + Strict Physical Gates</text>
+  <text x="672" y="137" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">• Full freedom on complex CSG/CAD, variance reduction &amp; scripting</text>
+  <text x="672" y="156" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">• Hard physics gates remain invariant: baselines, 2D/3D plots, statistics</text>
+
+  <!-- Down arrows into 6-Stage Pipeline -->
+  <line x1="332" y1="168" x2="332" y2="206" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+  <line x1="948" y1="168" x2="948" y2="206" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+
+  <!-- Section 2 Header -->
+  <text x="40" y="200" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#34D399">TIMELESS 6-STAGE PHYSICAL VERIFICATION PIPELINE</text>
+
+  <!-- 6 Stage Cards -->
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Stage 1 -->
+    <rect x="40" y="216" width="186" height="162" rx="12" fill="#101E36" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="56" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8">STAGE 01</text>
+    <text x="56" y="266" font-size="15" font-weight="700" fill="#F8FAFC">Discover &amp; Lock</text>
+    <text x="56" y="292" font-size="12" fill="#CBD5E1">Scan local baselines,</text>
+    <text x="56" y="310" font-size="12" fill="#CBD5E1">materials, CSG/CAD,</text>
+    <text x="56" y="328" font-size="12" fill="#CBD5E1">&amp; XS libraries first.</text>
+    <text x="56" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#7DD3FC">mc_audit discover</text>
+
+    <!-- Connector 1->2 -->
+    <line x1="226" y1="297" x2="244" y2="297" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+
+    <!-- Stage 2 -->
+    <rect x="246" y="216" width="186" height="162" rx="12" fill="#101E36" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="262" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8">STAGE 02</text>
+    <text x="262" y="266" font-size="15" font-weight="700" fill="#F8FAFC">Preflight Spec</text>
+    <text x="262" y="292" font-size="12" fill="#CBD5E1">Confirm conditions,</text>
+    <text x="262" y="310" font-size="12" fill="#CBD5E1">mesh density, bins,</text>
+    <text x="262" y="328" font-size="12" fill="#CBD5E1">&amp; target uncertainty.</text>
+    <text x="262" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#7DD3FC">mc_audit preflight</text>
+
+    <!-- Connector 2->3 -->
+    <line x1="432" y1="297" x2="450" y2="297" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+
+    <!-- Stage 3 -->
+    <rect x="452" y="216" width="186" height="162" rx="12" fill="#101E36" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="468" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#34D399">STAGE 03</text>
+    <text x="468" y="266" font-size="15" font-weight="700" fill="#F8FAFC">Geometry 2D/3D</text>
+    <text x="468" y="292" font-size="12" fill="#CBD5E1">Audit cells/surfaces,</text>
+    <text x="468" y="310" font-size="12" fill="#CBD5E1">render 2D slices &amp;</text>
+    <text x="468" y="328" font-size="12" fill="#CBD5E1">3D view; 0 overlaps.</text>
+    <text x="468" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6EE7B7">mc_audit input</text>
+
+    <!-- Connector 3->4 -->
+    <line x1="638" y1="297" x2="656" y2="297" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+
+    <!-- Stage 4 -->
+    <rect x="658" y="216" width="186" height="162" rx="12" fill="#101E36" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="674" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#34D399">STAGE 04</text>
+    <text x="674" y="266" font-size="15" font-weight="700" fill="#F8FAFC">Pilot &amp; FOM</text>
+    <text x="674" y="292" font-size="12" fill="#CBD5E1">Run pilot histories,</text>
+    <text x="674" y="310" font-size="12" fill="#CBD5E1">check FOM, size VR</text>
+    <text x="674" y="328" font-size="12" fill="#CBD5E1">&amp; runtime budget.</text>
+    <text x="674" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6EE7B7">FOM = 1/(R²·T)</text>
+
+    <!-- Connector 4->5 -->
+    <line x1="844" y1="297" x2="862" y2="297" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+
+    <!-- Stage 5 -->
+    <rect x="864" y="216" width="186" height="162" rx="12" fill="#101E36" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="880" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F59E0B">STAGE 05</text>
+    <text x="880" y="266" font-size="15" font-weight="700" fill="#F8FAFC">Cross-Host Check</text>
+    <text x="880" y="292" font-size="12" fill="#CBD5E1">Verify analytic limits,</text>
+    <text x="880" y="310" font-size="12" fill="#CBD5E1">10 statistical checks,</text>
+    <text x="880" y="328" font-size="12" fill="#CBD5E1">&amp; multi-host z-score.</text>
+    <text x="880" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#FCD34D">|z| &lt; 2.0 gate</text>
+
+    <!-- Connector 5->6 -->
+    <line x1="1050" y1="297" x2="1068" y2="297" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+
+    <!-- Stage 6 -->
+    <rect x="1070" y="216" width="170" height="162" rx="12" fill="#101E36" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="1086" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#C4B5FD">STAGE 06</text>
+    <text x="1086" y="266" font-size="15" font-weight="700" fill="#F8FAFC">Deliver Report</text>
+    <text x="1086" y="292" font-size="12" fill="#CBD5E1">Emit Run Manifest,</text>
+    <text x="1086" y="310" font-size="12" fill="#CBD5E1">error-bar figures,</text>
+    <text x="1086" y="328" font-size="12" fill="#CBD5E1">&amp; SHA-256 provenance.</text>
+    <text x="1086" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#DDD6FE">mc_audit manifest</text>
+  </g>
+
+  <!-- Footer caption -->
+  <text x="640" y="408" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">Every stage produces auditable artifacts — no silent exit-code-0 hallucinations, no hidden proprietary dependencies.</text>
+</svg>
