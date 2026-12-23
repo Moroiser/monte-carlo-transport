@@ -40,7 +40,7 @@ Today, nearly every Monte Carlo tool or AI skill on GitHub is **siloed inside a 
 
 Meanwhile, university labs, nuclear engineers, medical physicists, and AI coding agents keep running into the **exact same silent failure mode**: an AI agent generates syntactically valid input decks, gets **exit code `0`**, and renders a smooth plot — while quietly producing **physically wrong numbers** (inverted density signs, dangling `cell`/`surface` references, conflated surface current vs. flux tallies, uninspected 2D/3D overlaps, unconverged tails, or unpatched engine physics bugs).
 
-| Dimension | Unconstrained AI Prompting | Single-Engine Wrapper / Skill | **Monte Carlo Transport (Morois)** |
+| Dimension | Unconstrained AI Prompting | Single-Engine Wrapper / Skill | **Monte Carlo Transport** |
 |---|:---:|:---:|:---:|
 | Cross-engine coverage (`13` codes) | Ad-hoc / hallucinated | Single engine only | **Unified hub across `13` engines** |
 | Offline verified tool wayfinder (`33` tools) | Relies on stale memory | Narrow scope | **Timestamped catalog (`2026-12-17`)** |
