@@ -173,8 +173,8 @@ Designed to be shared directly with **nuclear engineering & medical physics facu
 - **Bilingual Adoption Playbooks**: [Academic & Research Group Guide (English)](references/academic-lab-guide.md) · [高校教学与课题组采用指南 (简体中文)](references/academic-lab-guide.zh-CN.md)
 - **Complete Physics & Code Checklists**:
   - [Standard 6-Stage Workflow](references/standard-workflow.md) / [六阶段标准工作流](references/standard-workflow.zh-CN.md)
-  - [Engine-Specific Pitfalls & Version Advisories](references/engine-checklists.md)
-  - [Physical Verification, FOM & Cross-Host Statistics](references/verification-and-visualization.md)
+  - [Engine Selection & Version Advisories](references/engine-guides.md)
+  - [Physical Verification, FOM & Cross-Host Statistics](references/physics-checklist.md)
   - [OpenMC End-to-End Slab Benchmark Template](examples/openmc_slab_benchmark.py)
 
 <details>
@@ -196,10 +196,10 @@ monte-carlo-transport/
 │   └── mc_audit.py                        # Zero-dep CLI: self-check, catalog, discover, input, preflight, manifest, openmc-env
 ├── references/
 │   ├── ecosystem-catalog.json             # 33 live-verified tools across 13 engines (as of 2026-12-17)
-│   ├── ecosystem-wayfinder.md             # Model-adaptive routing & curated tool guide
 │   ├── standard-workflow.md / .zh-CN.md   # Timeless 6-stage physical workflow
-│   ├── engine-checklists.md               # Cross-engine syntax, tally & version advisories
-│   ├── verification-and-visualization.md  # 2D/3D inspection, 10 statistical tests & z-score protocol
+│   ├── engine-guides.md                   # Cross-engine selection, syntax, tally & version advisories
+│   ├── physics-checklist.md               # 2D/3D inspection, 10 statistical tests & z-score protocol
+│   ├── run-manifest.schema.json           # Machine-readable Run Manifest provenance schema
 │   └── academic-lab-guide.md / .zh-CN.md  # University course & research group rollout guide
 ├── examples/
 │   ├── beer_lambert_benchmark.py          # Zero-dep 1D analytic vs. MC benchmark

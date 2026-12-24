@@ -2,6 +2,8 @@ cff-version: 1.2.0
 title: "Monte Carlo Transport: Cross-Engine Navigation and Scientific Verification Skill"
 message: "If you use this skill, workflow, or verification schema in your research or teaching, please cite it as below."
 type: software
+authors:
+  - name: "Morois"
 version: 0.1.0
 date-released: 2026-12-17
 license: Apache-2.0

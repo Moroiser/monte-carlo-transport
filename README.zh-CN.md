@@ -171,8 +171,8 @@ python -m unittest discover -s tests -v
 - **双语采用手册**：[高校教学与课题组采用指南（简体中文）](references/academic-lab-guide.zh-CN.md) · [Academic & Research Group Guide (English)](references/academic-lab-guide.md)
 - **核心工程参考**：
   - [六阶段标准工作流](references/standard-workflow.zh-CN.md) / [Standard Workflow (EN)](references/standard-workflow.md)
-  - [跨引擎语法陷阱与版本通告清单](references/engine-checklists.md)
-  - [几何切片、统计十检、FOM 与跨机 z-score 规范](references/verification-and-visualization.md)
+  - [跨引擎选型、语法陷阱与版本通告指南](references/engine-guides.md)
+  - [几何切片、统计十检、FOM 与跨机 z-score 规范](references/physics-checklist.md)
   - [OpenMC 平板输运门禁模板](examples/openmc_slab_benchmark.py)
 
 <details>
@@ -194,10 +194,10 @@ monte-carlo-transport/
 │   └── mc_audit.py                        # 零依赖 CLI：self-check / catalog / discover / input / preflight / manifest / openmc-env
 ├── references/
 │   ├── ecosystem-catalog.json             # 33 项实查工具与 Skill 目录（基准日 2026-12-17）
-│   ├── ecosystem-wayfinder.md             # 大小模型路由与垂类工具导航说明
 │   ├── standard-workflow.zh-CN.md / .md   # 六阶段物理验证标准工作流
-│   ├── engine-checklists.md               # 跨引擎语法、计分语义与已知 Bug 通告
-│   ├── verification-and-visualization.md  # 2D/3D 几何审查、统计十检与跨机检验方法
+│   ├── engine-guides.md                   # 跨引擎选型、语法、计分语义与已知 Bug 通告
+│   ├── physics-checklist.md               # 2D/3D 几何审查、统计十检与跨机检验方法
+│   ├── run-manifest.schema.json           # 机器可读的 Run Manifest 溯源契约
 │   └── academic-lab-guide.zh-CN.md / .md  # 高校教学与课题组落地手册
 ├── examples/
 │   ├── beer_lambert_benchmark.py          # 零依赖 1D 蒙卡解析与双流验证基准
