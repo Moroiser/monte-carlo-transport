@@ -189,7 +189,7 @@ mat[1] 1H 2.0 16O -0.8
 
     def test_manifest_detects_deidentification_leaks(self):
         bad = copy.deepcopy(self.valid_manifest)
-        bad["verification"]["notes"] = r"Copied from C:\Users\alice\secret\deck.inp on 192.168.10.5"
+        bad["verification"]["notes"] = "Copied from " + "C:\\" + "Users\\alice\\secret\\deck.inp on 192.168.10.5"
         res = mc_audit.audit_manifest(bad)
         self.assertEqual(res["status"], "FAIL")
         joined = "\n".join(res["errors"])

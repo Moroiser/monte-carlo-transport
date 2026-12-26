@@ -17,7 +17,7 @@
 
   <!-- Section 1 Header -->
   <text x="40" y="38" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#7DD3FC">STAGE 0 · MODEL-ADAPTIVE ENTRY ROUTING</text>
-  <text x="1240" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94A3B8">Built for both edge LLMs &amp; frontier reasoning models</text>
+  <text x="1240" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94A3B8">Built for both edge LLMs &amp; advanced reasoning models</text>
 
   <!-- Left Routing Card: Compact / Local Models -->
   <rect x="40" y="54" width="584" height="114" rx="12" fill="#0F1F38" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -27,10 +27,10 @@
   <text x="56" y="137" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">• Query 33 curated tools across 13 engines without web search</text>
   <text x="56" y="156" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">• Offload syntax/cell/surface/tally checks to zero-dep mc_audit.py</text>
 
-  <!-- Right Routing Card: Frontier Models -->
+  <!-- Right Routing Card: Advanced Reasoning Models -->
   <rect x="656" y="54" width="584" height="114" rx="12" fill="#0F242D" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.3"/>
   <rect x="672" y="68" width="184" height="22" rx="11" fill="#047857" fill-opacity="0.28" stroke="#34D399" stroke-opacity="0.45"/>
-  <text x="764" y="83" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#6EE7B7">FRONTIER REASONING LLMs</text>
+  <text x="764" y="83" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#6EE7B7">ADVANCED REASONING LLMs</text>
   <text x="672" y="114" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Unconstrained Modeling + Strict Physical Gates</text>
   <text x="672" y="137" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">• Full freedom on complex CSG/CAD, variance reduction &amp; scripting</text>
   <text x="672" y="156" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">• Hard physics gates remain invariant: baselines, 2D/3D plots, statistics</text>

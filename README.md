@@ -30,7 +30,7 @@
 
 **Monte Carlo Transport** is a vendor-neutral, cross-engine **Agent Skill** (`agentskills.io` compatible), **vertical ecosystem wayfinder**, and **zero-dependency scientific verification hub** for radiation and particle transport simulations across **MCNP, PHITS, OpenMC, Geant4, OpenGATE (GATE 10), OpenTOPAS, FLUKA, Serpent, SCALE, EGSnrc, PENELOPE, RMC, and SuperMC/TopMC**.
 
-> **Core philosophy:** Foundation models will keep getting smarter, faster, and cheaper — yet **physical reality never negotiates**. Whether an engineer uses a compact local LLM or a frontier reasoning model, baseline locking, 2D/3D geometry inspection, nuclear data provenance, statistical convergence, and cross-host reproducibility remain invariant.
+> **Core philosophy:** Foundation models will keep getting smarter, faster, and cheaper — yet **physical reality never negotiates**. Whether an engineer uses a compact local LLM or an advanced reasoning model, baseline locking, 2D/3D geometry inspection, nuclear data provenance, statistical convergence, and cross-host reproducibility remain invariant.
 
 ---
 
@@ -44,7 +44,7 @@ Meanwhile, university labs, nuclear engineers, medical physicists, and AI coding
 |---|:---:|:---:|:---:|
 | Cross-engine coverage (`13` codes) | Ad-hoc / hallucinated | Single engine only | **Unified hub across `13` engines** |
 | Offline verified tool wayfinder (`33` tools) | Relies on stale memory | Narrow scope | **Timestamped catalog (`2026-12-17`)** |
-| Model-adaptive routing (edge vs. frontier) | One-size-fits-all | Fixed prompt | **Dual-track Stage 0 routing** |
+| Model-adaptive routing (edge vs. flagship reasoning) | One-size-fits-all | Fixed prompt | **Dual-track Stage 0 routing** |
 | Local baseline & preflight locking | Often skipped | Rarely enforced | **Mandatory Stage 1 & 2 (`mc_audit.py`)** |
 | Zero-dependency static deck & tally audit | None | Heavy runtime deps | **Pure Python stdlib fast-path** |
 | 2D/3D geometry + `z`-score + Run Manifest | Manual | Partial | **End-to-end 6-stage reproducible gates** |
@@ -60,9 +60,9 @@ Meanwhile, university labs, nuclear engineers, medical physicists, and AI coding
 
 ### Three Durable Pillars
 
-1. **Stage 0 · Model-Adaptive Routing (Built for Both Edge & Frontier AI)**
+1. **Stage 0 · Model-Adaptive Routing (Built for Both Edge & Advanced Reasoning AI)**
    - **Compact / Edge / Local LLMs**: Uses our offline-readable `references/ecosystem-catalog.json` as a reliable vertical wayfinder (so even small models without web search can discover official skills like `PHITS 3.371+ AI`, `FUSION`, `PyMCNP`, `AREX-Skill`, or `AutoFLUKA 2.0`), while offloading deterministic checks to `scripts/mc_audit.py`.
-   - **Frontier Reasoning Models**: Imposes **zero artificial ceiling** on modeling creativity, CAD/CSG scripting, or variance-reduction strategy — enforcing only the physical verification invariants that never go obsolete.
+   - **Advanced Reasoning Models**: Imposes **zero artificial ceiling** on modeling creativity, CAD/CSG scripting, or variance-reduction strategy — enforcing only the physical verification invariants that never go obsolete.
 2. **Timeless 6-Stage Standard Workflow ([English](references/standard-workflow.md) · [简体中文](references/standard-workflow.zh-CN.md))**
    - **Stage 1 (`discover`)**: Audit the user's own local baseline assets first (existing material cards, CSG/CAD geometry, cross-section libraries, prior validated decks) before authoring anything new.
    - **Stage 2 (`preflight`)**: Explicitly confirm operating conditions, mesh density, step/energy bins, normalization, and uncertainty targets with the researcher.

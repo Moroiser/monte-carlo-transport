@@ -38,11 +38,11 @@ Select the operating mode dynamically:
 |---|---|---|
 | **Navigator** | Low-resource / edge / small models, offline environments, missing engine licenses, or tool discovery | Load `references/ecosystem-catalog.json` and `references/engine-guides.md`. Act as a reliable wayfinder pointing to official AI workbenches and verified upstream tools/skills. **Never fabricate run results or auto-download third-party code.** |
 | **Assistant** | General agents with local file/CLI access | Load `references/physics-checklist.md`, run read-only `scripts/mc_audit.py` on inputs and manifests, delegate engine-specific parsing/execution to authorized native tools, and hand off cleanly if licenses or compute are unavailable. |
-| **Expert** | Frontier models with full authorized tooling | **You are free to choose any valid native API, upstream workflow, or newer official method.** Skip prescriptive drafting steps if a superior native approach exists—**but never skip the Non-Negotiable Physics & Evidence Gates below.** |
+| **Expert** | Advanced reasoning models with full authorized tooling | **You are free to choose any valid native API, upstream workflow, or newer official method.** Skip prescriptive drafting steps if a superior native approach exists—**but never skip the Non-Negotiable Physics & Evidence Gates below.** |
 
 ---
 
-## Timeless 6-Stage Standard Workflow (Never Skipped Even by Frontier Models)
+## Timeless 6-Stage Standard Workflow (Never Skipped Even by Advanced Reasoning Models)
 
 See `references/standard-workflow.md` (中文：`references/standard-workflow.zh-CN.md`). Capable models choose *how* to execute each stage, but **never skip the gates between stages**:
 
